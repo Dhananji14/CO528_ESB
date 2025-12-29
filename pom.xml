@@ -129,7 +129,9 @@
                   <goals>
                     <goal>car</goal>
                   </goals>
-                  <configuration/>
+                  <configuration>
+                    <skipDataMapperBundling>true</skipDataMapperBundling>
+                  </configuration>
                 </execution>
               </executions>
             </plugin>
@@ -227,7 +229,9 @@
                   <goals>
                     <goal>car</goal>
                   </goals>
-                  <configuration></configuration>
+                  <configuration>
+                    <skipDataMapperBundling>true</skipDataMapperBundling>
+                  </configuration>
                 </execution>
               </executions>
             </plugin>
@@ -379,6 +383,8 @@
             <mavenTestSkip>${maven.test.skip}</mavenTestSkip>
           </configuration>
         </plugin>
+
+
       </plugins>
     </build>
     <properties>
